@@ -4,20 +4,17 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\PostController;
 
-// Tampilan Landing Page Utama (Umum)
-Route::get('/', function () {
-    return view('welcome');
-});
+// Tampilan Halaman Depan Terbuka (Portal Berita Utama)
+Route::get('/', [PostController::class, 'home'])->name('news.home');
 
-// Proses Auth Komplit
+// Proses Autentikasi Tugas Sebelumnya (Login/Register)
 Route::get('/register', [AuthController::class, 'showRegister'])->name('register');
 Route::post('/register', [AuthController::class, 'register']);
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
 Route::post('/login', [AuthController::class, 'login']);
 Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 
-// Proteksi Halaman setelah login
+// Proteksi Fitur CRUD Admin (Hanya Bisa Diakses Setelah Login)
 Route::middleware('auth')->group(function () {
-    // Baris ini sudah diperbaiki untuk memanggil PostController
-    Route::get('/home', [PostController::class, 'index'])->name('home'); 
+    Route::resource('post', PostController::class);
 });

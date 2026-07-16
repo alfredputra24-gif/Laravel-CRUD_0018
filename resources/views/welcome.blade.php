@@ -1,65 +1,45 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kabar Burung - Portal Berita Terkini</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-</head>
-<body class="bg-gray-50 text-gray-900 font-sans">
+@extends('master')
+@section('title', 'Kabar Burung - Portal Berita')
 
-    <header class="border-b border-gray-200 bg-white sticky top-0 z-50 shadow-xs">
-        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-            <a href="/" class="text-3xl font-black tracking-tight text-red-600">KABAR BURUNG</a>
-            <div class="space-x-4">
-                <a href="/login" class="text-sm font-semibold text-gray-600 hover:text-gray-900">Log In</a>
-                <a href="/register" class="bg-red-600 text-white px-4 py-2 rounded-md text-sm font-semibold hover:bg-red-700 transition">Daftar</a>
+@section('body')
+<div class="d-flex justify-content-between align-items-center my-4 pb-2 border-bottom">
+    <h1 class="fw-bold text-primary">Kabar Burung</h1>
+    <div>
+        @if (Route::has('login'))
+            @auth
+                <a href="{{ route('post.index') }}" class="btn btn-success me-2">Kelola CRUD Admin</a>
+                <form action="{{ route('logout') }}" method="POST" class="d-inline">
+                    @csrf
+                    <button type="submit" class="btn btn-danger">Keluar</button>
+                </form>
+            @else
+                <a href="{{ route('login') }}" class="btn btn-outline-primary me-2">Log In</a>
+                @if (Route::has('register'))
+                    <a href="{{ route('register') }}" class="btn btn-primary">Daftar</a>
+                @endif
+            @endauth
+        @endif
+    </div>
+</div>
+
+<div class="row">
+    @forelse($posts as $post)
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="{{ asset('storage/' . $post->image) }}" class="card-img-top" alt="Gambar Berita" style="height: 200px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="card-title fw-bold">{{ $post->title }}</h5>
+                    <p class="card-text text-muted small">Diposting pada: {{ $post->created_at->format('d M Y') }}</p>
+                    <p class="card-text flex-grow-1">{{ Str::limit($post->content, 120, '...') }}</p>
+                    
+                    <a href="{{ route('post.show', $post->id) }}" class="btn btn-primary mt-auto">Baca Selengkapnya</a>
+                </div>
             </div>
         </div>
-    </header>
-
-    <main class="max-w-6xl mx-auto px-4 py-8">
-        <div class="border-b border-gray-300 pb-2 mb-6">
-            <h2 class="text-xl font-bold uppercase tracking-wider text-gray-700">Berita Utama</h2>
+    @empty
+        <div class="col-12 text-center my-5">
+            <p class="text-muted fs-5">Belum ada berita yang diterbitkan saat ini.</p>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            @php $posts = \App\Models\Post::all(); @endphp
-            
-            @forelse($posts as $post)
-                <article class="bg-white rounded-lg shadow-xs overflow-hidden border border-gray-100 flex flex-col justify-between">
-                    <div>
-                        @if($post->image)
-                            <img src="{{ $post->image }}" alt="{{ $post->title }}" class="w-full h-48 object-cover">
-                        @endif
-                        <div class="p-5">
-                            <span class="inline-block bg-red-100 text-red-700 text-xs font-bold uppercase px-2 py-1 rounded mb-3">
-                                {{ $post->category }}
-                            </span>
-                            <h3 class="text-xl font-bold leading-snug hover:text-red-600 mb-2">
-                                <a href="#">{{ $post->title }}</a>
-                            </h3>
-                            <p class="text-gray-600 text-sm line-clamp-3 mb-4">
-                                {{ $post->content }}
-                            </p>
-                        </div>
-                    </div>
-                    <div class="px-5 pb-5 pt-2 border-t border-gray-50 text-xs text-gray-500 flex justify-between items-center">
-                        <span>Oleh: <strong class="text-gray-700">{{ $post->publisher }}</strong></span>
-                        <span>{{ $post->created_at->diffForHumans() }}</span>
-                    </div>
-                </article>
-            @empty
-                <p class="text-gray-500 col-span-3 text-center py-12">Belum ada berita yang diterbitkan.</p>
-            @endforelse
-        </div>
-    </main>
-
-    <footer class="bg-gray-900 text-gray-400 py-8 mt-12 border-t border-gray-800">
-        <div class="max-w-6xl mx-auto px-4 text-center text-sm">
-            <p>&copy; 2026 Kabar Burung. Tugas Praktikum Pemrograman Web.</p>
-        </div>
-    </footer>
-
-</body>
-</html>
+    @endforelse
+</div>
+@stop
