@@ -1,59 +1,10 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
-
-## About Laravel
-
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
-
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
-
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<img width="1918" height="1198" alt="Screenshot 2026-07-17 110148" src="https://github.com/user-attachments/assets/5ab067b8-bb7b-408a-981b-cf942eb215ba" />
+<img width="1918" height="1198" alt="Screenshot 2026-07-17 110335" src="https://github.com/user-attachments/assets/7d6d1e4b-15bc-43c3-a799-f1853c991a16" />
+<img width="1908" height="1198" alt="Screenshot 2026-07-17 110430" src="https://github.com/user-attachments/assets/3d0f9401-e449-4134-8d1d-279cd9aadf9a" />
+<img width="1918" height="1197" alt="Screenshot 2026-07-17 110440" src="https://github.com/user-attachments/assets/4148e986-a2ca-4143-a5f1-7c23eb4217e1" />
+<img width="1918" height="1197" alt="Screenshot 2026-07-17 110502" src="https://github.com/user-attachments/assets/48c86dfc-3393-448f-b37f-cc1aecf196a1" />
+<img width="1917" height="1198" alt="Screenshot 2026-07-17 110524" src="https://github.com/user-attachments/assets/47e9321d-0ac8-4e32-a165-f975e8c2a0a5" />
+<img width="1918" height="1198" alt="Screenshot 2026-07-17 110739" src="https://github.com/user-attachments/assets/8023e061-617c-458a-aa41-bdfb75dc24c6" />
+<img width="1918" height="1198" alt="Screenshot 2026-07-17 110751" src="https://github.com/user-attachments/assets/2748c7f2-f165-4014-8cdc-fcb09e5b0b78" />
+<img width="1918" height="1198" alt="Screenshot 2026-07-17 110811" src="https://github.com/user-attachments/assets/f00426bc-7cc1-432b-9f99-75c946bbb570" />
+<img width="1918" height="1198" alt="Screenshot 2026-07-17 110852" src="https://github.com/user-attachments/assets/01e85516-81c4-43fb-a52b-fd9d1d4a8e70" />
